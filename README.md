@@ -29,8 +29,8 @@ distance     = (real_width x focal_length) / pixel_width      (every frame)
 
 ## Installation
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
+git clone https://github.com/sirajpatel-032007/Real_Time_Face_Distance.git
+cd Real_Time_Face_Distance
 pip install -r requirements.txt
 ```
 
